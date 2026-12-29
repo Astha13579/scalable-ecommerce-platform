@@ -319,7 +319,7 @@ Upcoming API documentation will include:
 
 | Name            | Role                                          |
 | --------------- | --------------------------------------------- |
-| Astha Goyal     | Backend Development, Database, Authentication |
+| Astha           | Backend Development, Database, Authentication |
 | <Teammate Name> | Frontend Development, Product & Cart Modules  |
 
 ---
